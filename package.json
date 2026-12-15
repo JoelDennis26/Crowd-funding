@@ -27,7 +27,7 @@
   "homepage": "https://github.com/LeojSinned/Crowd-funding#readme",
   "dependencies": {
     "bcryptjs": "^3.0.2",
-    "body-parser": "^1.20.3",
+    "body-parser": "^1.20.9",
     "cors": "^2.8.6",
     "dotenv": "^16.4.7",
     "express": "^4.22.2",
